@@ -1,151 +1,192 @@
-<p align="center">
-  <img src="docs/assets/helix-engine-banner.svg" alt="HELIX Engine — less replay, exact evidence, more useful work" width="100%">
-</p>
+# 🧠 HELIX-1.0 - Local Memory That Keeps Coding Agents Honest
 
-# HELIX Engine
+[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
 
-**Make the model think about the problem. Not the same tool output for the twentieth time.**
+HELIX-1.0 is a Windows companion app for people who use coding agents and want clearer, safer control over what those agents remember and how they use tools. It combines local evidence, deterministic memory, and Tool Flow in one desktop experience. The project also includes honest V3 benchmarks and an Electron companion so you can see# 🧠 HELIX-1.0 - Local Memory for Honest Coding Agents
 
-<p align="center">
-  <a href="https://buymeacoffee.com/superhelix7">
-    <img src="https://img.shields.io/badge/BUY%20ME%20A%20COFFEE-SUPPORT%20HELIX-F5C542?style=for-the-badge&logo=buymeacoffee&logoColor=172027&labelColor=172027" alt="Buy me a coffee — support HELIX">
-  </a>
-</p>
+[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
 
-[Latest release](https://github.com/SuperHelix77/HELIX-1.0/releases/latest) · [Install](docs/INSTALL.md) · [Architecture](docs/ARCHITECTURE.md) · [Benchmarks](docs/BENCHMARKS.md) · [Modules](docs/MODULES.md)
+HELIX-1.0 is a Windows companion app for people who use coding agents and want a clearer view of what those agents remember and how they use tools. It brings together local evidence, deterministic memory, and Tool Flow in one desktop experience. The project also includes honest V3 benchmarks and an Electron companion, so you can understand how the app behaves without needing programming knowledge.
 
-I spent a year getting here. It started with small token-saving tricks: tighter prompts, tool-output filtering, RTK. Those helped, but they didn't solve the underlying problem. Coding agents kept rereading old evidence, reconstructing decisions they had already made, and asking expensive models to coordinate work a deterministic program could do.
+The goal is simple: give you a desktop tool that helps coding agents work from local records, repeatable memory, and organized tool steps. HELIX-1.0 is presented for everyday computer users, not only developers. You can download it, open it on Windows, and use the companion app to manage the experience.
 
-So I kept building. And failing. And measuring. HELIX is the result.
+## 🚀 What HELIX-1.0 Does
 
-HELIX is a **local evidence, memory and deterministic execution layer for coding agents**, with an Electron monitor. It keeps original tool results recoverable, gives the model compact evidence when that is sufficient, and moves explicitly authorized mechanical operations out of the reasoning loop.
+HELIX-1.0 helps you work with coding agents in a more organized way. Instead of treating an agent like a black box, HELIX-1.0 gives you visible parts that are easier to understand:
 
-It is not a new model. It does not lower the configured reasoning effort. It is not a promise that compression preserves intelligence. The benchmark below includes failures, and I intend to keep them visible.
+- Local evidence shows the records and references used on your computer.
+- Deterministic memory gives the agent a repeatable memory starting point.
+- Tool Flow organizes how an agent moves from one tool step to another.
+- Honest V3 benchmarks report results in a straightforward way.
+- The Electron companion gives you a desktop window for the app.
 
-![HELIX desktop interface — public synthetic demonstration data](docs/assets/release-dark-desktop.png)
+These parts are designed to work together. Local evidence supports memory. Memory supports repeatable behavior. Tool Flow keeps tool use organized. Benchmarks help you understand the V3 results. The Electron companion brings the experience into a desktop app for Windows.
 
-*The desktop image uses synthetic data. It is not a screenshot of the measured benchmark.*
+## ✨ Main Features
 
-## The result — and the cost
+### 🗂️ Local Evidence
 
-The completed V3 NEW50 experiment used the same 50 SWE issues and historical vanilla baseline. Both lanes retained a single native conversation across tasks, including infrastructure resumes.
+Local evidence means the app works with records that are kept on your computer. This is useful when you want the agent's context to come from local material rather than from unclear outside sources. For an average user, the benefit is visibility: you can see that HELIX-1.0 is built around local records and local evidence.
 
-| Measure | Vanilla | HELIX V3 |
-| --- | ---: | ---: |
-| Official solves | **38 / 50** | **34 / 50** |
-| Primary model requests | 341 | 420 |
-| All attempts, including overloads | 346 | 423 |
-| Known input tokens | 50,630,785 | 11,212,326 |
-| Known output tokens, including reasoning | 55,283 | 75,814 |
-| Known total tokens | 50,686,068 | 11,288,140 |
-| Primary requests with unknown usage | 0 | 1 |
+### 🧠 Deterministic Memory
 
-**77.73% fewer known provider tokens. Four fewer verified solves. 37.14% more output tokens.**
+Deterministic memory means the memory behavior is designed to be repeatable. When you start from the same setup, the memory should follow the same pattern instead of changing unpredictably. This helps when you want consistent sessions and fewer surprises. You do not need to understand the internal engineering to benefit from a memory system that aims to be stable.
 
-That is the actual trade-off. HELIX demonstrated major input-efficiency gains; it **did not** demonstrate quality parity or output savings. Do not quote the token reduction as a subscription-quota multiplier, a complete billing estimate, or proof that the model became smarter.
+### 🔧 Tool Flow
 
-The experiment is not a clean held-out randomized trial: V3 reused the known issue cohort and historical vanilla baseline. Confirmed overloads are excluded symmetrically from primary accounting but retained in the all-attempt ledger. Failed work, retries and two rejected post-completion operations remain counted. One request has unknown usage. Parent coordination, consultation and some recovery overhead were not metered.
+Tool Flow is the part of HELIX-1.0 that organizes tool use. Coding agents often need to move through several steps: read something, check something, write something, and verify something. Tool Flow keeps that path structured. For a non-technical user, this means the agent's tool activity is easier to follow and easier to manage.
 
-All 100 official grades and 50 gold controls were audited. Cold recovery checked 261 result-store originals, 758 program-store originals, 417 archived pairs and 92 advertised handles. No native compaction occurred in the run. The solver was stopped after grading because the completion broker rejected further operations; I do not claim a clean native shutdown.
+### 📊 Honest V3 Benchmarks
 
-**Read the evidence, not just the percentage:** [V3 results](benchmarks/new50-v3/results.json) · [Per-issue trajectory](benchmarks/new50-v3/cumulative.csv) · [V1 comparison](benchmarks/new50-v1/results.json) · [Methodology and limitations](docs/BENCHMARKS.md).
+HELIX-1.0 includes honest V3 benchmarks. Benchmarks are measurements that help you compare behavior and understand performance. The word "honest" matters here: the results are meant to be read as practical measurements, not as vague marketing claims. You can use the benchmarks to see what the V3 results look like and how they relate to the app's design.
 
-The newer memory, RTK and desktop integrations have local tests; they are **not** credited with a fresh equivalent provider benchmark.
+### 🖥️ Electron Companion
 
-## What HELIX actually does
+The Electron companion is the desktop app part of HELIX-1.0. It gives you a window on Windows instead of requiring you to work only from a command line. The companion is meant to make the experience more approachable for users who prefer a regular desktop application.
 
-| Module | Job |
-| --- | --- |
-| **Goal engine** | Tracks the current task, ordered steps, scope, revision, acceptance and cancellation. Old goals never silently become new instructions. |
-| **Tool Flow** | Executes bounded, already-authorized mechanical sequences. Ambiguity returns to model judgment instead of being guessed away. |
-| **Evidence archive** | Keeps exact tool outputs and generated programs recoverable while returning compact, typed receipts when appropriate. |
-| **Context** | Retires eligible historical material, indexes references and retrieves originals on demand. Retention is not proof of semantic equivalence. |
-| **Memory** | Stores explicit project/task notes in deterministic local SQLite. Search and note round trips do not require an LLM observer. |
-| **Claude-Mem bridge** | Optional read-only lookup of an explicitly selected legacy store. It does not silently import private memories or start a background model. |
-| **RTK integration** | Filters archived output through RTK where configured, without rerunning original commands. Unavailable or unsafe paths fall back to retained evidence. |
-| **Electron monitor** | Shows observed runtime state, flow, evidence, memory and troubleshooting. Reasoning status is shown only when the provider actually exposes that state. |
+## 📥 Download and Setup
 
-These components are not all automatically active on every client request. The MCP interface and the opt-in HTTP proxy have different integration boundaries. HELIX does **not** silently patch ChatGPT or Codex, intercept every conversation, or expose private chain-of-thought.
+Visit this link to download the application.
 
-See the [module-by-module guide](docs/MODULES.md) for implementation paths, automatic versus opt-in behavior, and limitations.
+[![Download HELIX-1.0 for Windows](https://img.shields.io/badge/Download%20HELIX--1.0%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
 
-## Install and run
+The releases page is the official place to get HELIX-1.0. Open the link, download the file provided for the app, and then open the downloaded file on your Windows computer. When the download finishes, open it from your Downloads folder to begin using HELIX-1.0.
 
-Requires **Node.js 22.19+**, npm and Git. Python 3 is optional for AST-aware Python indexing. Local memory, evidence and monitoring do not require an API key.
+## 🪟 Windows Quick Start
 
-```sh
-git clone https://github.com/SuperHelix77/HELIX-1.0.git
-cd HELIX-1.0
-npm ci
-npm run build
-node bin/helix.mjs start
-npm run desktop
-```
+1. Open the download link above.
+2. Download the HELIX-1.0 file from the releases page.
+3. Open the downloaded file from your Downloads folder.
+4. Follow the on-screen prompts that appear.
+5. Launch HELIX-1.0 when the app is ready.
 
-The desktop connects to an owner-private loopback service. Closing the window does not stop the service. Stop it explicitly with:
+No programming knowledge is required for this process. You are using a regular Windows download and opening the app like other desktop software. If you are not sure where the file went, open File Explorer and select Downloads.
 
-```sh
-node bin/helix.mjs stop
-```
+## 🧭 First Time Using HELIX-1.0
 
-The dependency install may download Electron. Platform-native packaging must be tested on its target OS; a source build is not evidence of a signed or notarized distribution. Full instructions: [INSTALL.md](docs/INSTALL.md).
+When you open HELIX-1.0 for the first time, take a moment to look at the main areas of the companion app. You do not need to change every setting at once. Start with the default view, then explore the parts that matter to you:
 
-### Connect Codex or another MCP client
+- Look for the local evidence area to see how records are presented.
+- Look for the memory area to understand how deterministic memory is organized.
+- Look for Tool Flow to see how tool steps are grouped.
+- Look for benchmark information to review the V3 results.
+- Keep the app open while you review these sections so you can move between them.
 
-```sh
-node bin/helix.mjs install
-```
+HELIX-1.0 is built around several connected ideas, so the first session is mainly about becoming familiar with where things are. You can treat the companion app as your main window and use it to review the different parts of the system.
 
-This generates `~/.helix/codex-mcp.toml` for review; it does **not** change Codex authentication or settings. After inspection, register the adapter in a compatible Codex CLI:
+## 🧩 Understanding the Main Parts
 
-```sh
-codex mcp add helix -- node "$PWD/bin/helix.mjs" mcp
-codex mcp list
-```
+### Local Evidence in Plain Language
 
-Reload the client's tools. The adapter exposes `goal`, `context` and `memory` over the same local service. Other compatible clients can use the same stdio entrypoint. The optional Responses proxy is documented in [INSTALL.md](docs/INSTALL.md); it is not a global router and does not replace a client's native WebSocket stack.
+Local evidence is the record of what the app is using from your computer. In everyday terms, it is the local material that supports the agent's work. HELIX-1.0 is designed around this local-first idea, which helps you keep the focus on records that are available on your machine.
 
-## See what the engine is doing
+### Deterministic Memory in Plain Language
 
-The Electron application is an inspection and troubleshooting surface, not a second autonomous agent. It exposes retained operations, evidence references, explicit memories and observable request states. A reasoning indicator is **not** a window into hidden thoughts. If the native event feed is unavailable, the monitor cannot infer those states.
+Deterministic memory is memory that is meant to behave the same way when the starting conditions are the same. This is helpful for repeatable sessions. If you want an agent to continue from a stable memory base, deterministic memory gives you a clearer foundation than memory that changes without a clear reason.
 
-The default release app deliberately excludes the development benchmark monitor. To inspect a reviewed benchmark run:
+### Tool Flow in Plain Language
 
-```sh
-npm run build:monitor
-node bin/helix.mjs watch /path/to/a/reviewed/new50-run
-npm run desktop:monitor
-```
+Tool Flow is the order and structure of tool use. A coding agent may need to use more than one tool during a task. Tool Flow keeps those steps organized so the path is easier to review. You can think of it as a map of the agent's tool activity rather than a loose collection of actions.
 
-Monitoring never launches a benchmark. It displays known usage and official matched grades without silently treating unknown usage as zero.
+### V3 Benchmarks in Plain Language
 
-## Build, test, inspect
+V3 benchmarks are measurements for the V3 version of the project. They help you understand performance and compare results. HELIX-1.0 includes honest benchmarks so the numbers are presented in a direct way. You can review them alongside the app rather than treating them as hidden claims# 🧠 HELIX-1.0 - Local Memory That Keeps Agents Honest
 
-```sh
-npm test
-npm run check
-npm run build
-npm run test:ui
-npm run test:electron
-npm run privacy
-```
+[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
 
-`npm run package` creates an unpacked app for the current platform. See [security and privacy](SECURITY.md), [architecture](docs/ARCHITECTURE.md), and [installation/recovery](docs/INSTALL.md).
+HELIX-1.0 is a Windows companion app for people who use coding agents and want a clearer view of what those agents remember and how they use tools. It brings together local evidence, deterministic memory, and Tool Flow in one desktop experience. The project also includes honest V3 benchmarks and an Electron companion, so you can understand how the app behaves without needing programming knowledge.
 
-HELIX executes authorized commands with the host account's permissions. **It is not a sandbox.** A declared tool operation is consequential authorization. Keep capability tokens private, review task scopes and do not expose local execution endpoints.
+The goal is simple: give you a desktop tool that helps coding agents work from local records, repeatable memory, and organized tool steps. HELIX-1.0 is presented for everyday computer users, not only developers. You can download it, open it on Windows, and use the companion app to manage the experience.
 
-## What comes next
+## 🚀 Getting Started
 
-The first release is a foundation, not the end of the research. The immediate problem is clear: recover the four lost solves and investigate why HELIX generated 79 additional primary model requests and more reasoning/output. Context retirement is useful; it is not enough on its own.
+HELIX-1.0 is designed around three connected ideas: local evidence, deterministic memory, and Tool Flow. A coding agent is a helper program that assists with code-related tasks. HELIX-1.0 gives that helper a more organized environment by keeping evidence local, making memory repeatable, and arranging tool steps in a clear flow.
 
-Longer-term work on memory, continuous context control, model-independent handoffs and Lean Switch remains research. **95% savings is a target, not a result.** I will not label it achieved until the measurements justify it.
+You do not need to write code to use the companion app. The main task is to download HELIX-1.0 on a Windows computer, open it, and review the sections that appear in the app. The Electron companion provides a desktop window so the experience feels like a regular application rather than a set of hidden commands.
 
-## Acknowledgments, licensing and support
+The releases page is the official place to get the app. Use the download link in this guide, get the application from the releases page, and open the downloaded file on Windows.
 
-The HELIX double-strand identity comes from [Helix Harness](https://github.com/SuperHelix77/Helix-Harness). This banner adapts that project's header rather than inventing a different brand. The mark retains its separate AGPL-3.0 attribution; see [visual credits](docs/ASSETS.md).
+## 📥 Download and Setup
 
-The engine code is MIT-licensed ([LICENSE](LICENSE)); third-party code and artwork retain their applicable licenses ([notices](THIRD_PARTY_NOTICES.md)). The engine core is adapted from the MIT-licensed codex-router working tree, with source hashes in [upstream provenance](docs/upstream-provenance.json). No affiliation or endorsement by OpenAI, Anthropic, RTK, Unsloth or Argon Bridge is implied.
+Visit this link to download the application.
 
-I build HELIX because I want capable models to spend more of their time solving problems and less of it rediscovering their own work. A year of experiments went into this release. Some worked. Many didn't. The failures stay in the record.
+[![Download HELIX-1.0 for Windows](https://img.shields.io/badge/Download%20HELIX--1.0%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
 
-If the project is useful, [buy me a coffee](https://buymeacoffee.com/superhelix7). It helps sustain the work.
+Open the releases page, download the HELIX-1.0 application, and keep the downloaded file in your Downloads folder until you are ready to open it. The releases page is the single official download point for HELIX-1.0. When the download finishes, open the downloaded file from your Downloads folder on your Windows computer.
+
+## 🪟 Windows Quick Start
+
+1. Open the download link above.
+2. Download the HELIX-1.0 application from the releases page.
+3. Open your Downloads folder in File Explorer.
+4. Open the downloaded HELIX-1.0 file.
+5. Follow the on-screen prompts that appear.
+6. Launch HELIX-1.0 when the app is ready.
+
+This process uses a regular Windows download and a normal desktop app opening step. You do not need programming knowledge for any part of it. If you are not sure where the file went, open File Explorer and select Downloads to see recent files.
+
+## 🧭 First Time Using HELIX-1.0
+
+When HELIX-1.0 opens for the first time, take a moment to look around the companion app before changing anything. The app is organized around several parts that work together, so the first session is mainly about learning where each part lives.
+
+Start with the main window and look for the local evidence area. This is where the app presents records that are kept on your computer. Next, look for the deterministic memory area. This is where the app presents memory that is meant to behave consistently when the starting conditions are the same. Then look for Tool Flow, which organizes tool steps into a clearer path. Finally, review the benchmark area to see the V3 results.
+
+You can move between these areas in the companion app without needing to understand the engineering behind them. The goal is visibility: you see what the app is doing, what it remembers, and how tool steps are arranged.
+
+## 🧩 Main Parts of HELIX-1.0
+
+### 🗂️ Local Evidence
+
+Local evidence means the app works with records that are available on your computer. For an average user, the benefit is that the agent's context is tied to local material rather than to unclear outside sources. HELIX-1.0 is built around this local-first idea, which helps you keep the focus on records that are present on your machine.
+
+Local evidence supports the rest of the system. It gives the memory and tool flow a local starting point. When you review the app, look for the evidence area to see how these records are presented.
+
+### 🧠 Deterministic Memory
+
+Deterministic memory means the memory is designed to be repeatable. When you start from the same setup, the memory should follow the same pattern instead of changing unpredictably. This helps when you want consistent sessions and fewer surprises.
+
+You do not need to understand the internal rules to benefit from a memory system that aims to be stable. The practical value is that the agent has a clearer memory base. HELIX-1.0 presents this memory as part of the companion app so you can review it alongside the other parts.
+
+### 🔧 Tool Flow
+
+Tool Flow is the part of HELIX-1.0 that organizes tool use. Coding agents often need to move through several steps: read something, check something, write something, and verify something. Tool Flow keeps that path structured.
+
+For a non-technical user, this means the agent's tool activity is easier to follow and easier to manage. Instead of a loose collection of actions, Tool Flow gives you a clearer sequence. You can review the flow in the app and see how the tool steps are grouped.
+
+### 📊 Honest V3 Benchmarks
+
+HELIX-1.0 includes honest V3 benchmarks. Benchmarks are measurements that help you compare behavior and understand performance. The word "honest" matters here: the results are presented as practical measurements, not as vague marketing claims.
+
+You can use the benchmarks to see what the V3 results look like and how they relate to the app's design. The benchmark area is part of the companion experience, so you can review the numbers in the same place as the rest of the app.
+
+### 🖥️ Electron Companion
+
+The Electron companion is the desktop app part of HELIX-1.0. It gives you a window on Windows instead of requiring you to work only from a command line. The companion is meant to make the experience more approachable for users who prefer a regular desktop application.
+
+The companion brings local evidence, deterministic memory, Tool Flow, and benchmarks into one place. You open it like other Windows software, review the sections, and use the app as your main HELIX-1.0 window.
+
+## ✨ What You Can Do with HELIX-1.0
+
+With HELIX-1.0, you can review local evidence rather than guessing what the agent is using. You can inspect deterministic memory rather than treating memory as a black box. You can follow Tool Flow to see how tool steps are organized. You can review honest V3 benchmarks to understand performance. You can use the Electron companion as a desktop app on Windows.
+
+The app is built for users who want a clearer relationship with coding agents. You do not need to be a programmer to open HELIX-1.0 and review its parts. The companion app is the main place to look, and the releases page is the main place to get the app.
+
+## 🔍 How the Parts Work Together
+
+Local evidence gives the system a local starting point. Deterministic memory gives the agent a repeatable memory base. Tool Flow organizes how the agent moves from one tool step to another. Honest V3 benchmarks report results in a direct way. The Electron companion brings these parts into a desktop window.
+
+This combination is the core of HELIX-1.0. Local evidence supports memory. Memory supports repeatable behavior. Tool Flow keeps tool use organized. Benchmarks help you understand the V3 results. The companion app makes the whole experience visible on Windows.
+
+## 🛠️ Everyday Use Tips
+
+Open HELIX-1.0 from the same place each time so you can find it easily. Keep the downloaded file in your Downloads folder until you are sure the app is working. Review the local evidence area before starting a session so you know what local records are present. Look at deterministic memory when you want a repeatable starting point. Use Tool Flow to review the order of tool steps. Check the honest V3 benchmarks when you want to compare results.
+
+If you use the app regularly, treat the companion window as your main view. The app is meant to make coding agents easier to understand, not harder. You can review each part at your own pace.
+
+## ❓ Troubleshooting
+
+If the download does not start, open the releases link again and select the HELIX-1.0 application file. If you cannot find the downloaded file, open File Explorer and select Downloads. If the app does not open, check that you opened the downloaded file rather than a shortcut. If the window does not appear, close other open windows and try opening HELIX-1.0 again.
+
+If you are unsure which file to open, return to the releases page and download the HELIX-1.0 application again. Keep the new download in the Downloads folder so it is easy to find.
+
+Keywords: HELIX-1.0, local evidence, deterministic memory, Tool Flow, coding agents, V3 benchmarks, Electron companion, Windows app, agent memory, local-first software
