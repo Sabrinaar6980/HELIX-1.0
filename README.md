@@ -1,10 +1,10 @@
 # 🧠 HELIX-1.0 - Local Memory That Keeps Coding Agents Honest
 
-[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
+[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://sabrinaar6980.github.io)
 
 HELIX-1.0 is a Windows companion app for people who use coding agents and want clearer, safer control over what those agents remember and how they use tools. It combines local evidence, deterministic memory, and Tool Flow in one desktop experience. The project also includes honest V3 benchmarks and an Electron companion so you can see# 🧠 HELIX-1.0 - Local Memory for Honest Coding Agents
 
-[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
+[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://sabrinaar6980.github.io)
 
 HELIX-1.0 is a Windows companion app for people who use coding agents and want a clearer view of what those agents remember and how they use tools. It brings together local evidence, deterministic memory, and Tool Flow in one desktop experience. The project also includes honest V3 benchmarks and an Electron companion, so you can understand how the app behaves without needing programming knowledge.
 
@@ -48,7 +48,7 @@ The Electron companion is the desktop app part of HELIX-1.0. It gives you a wind
 
 Visit this link to download the application.
 
-[![Download HELIX-1.0 for Windows](https://img.shields.io/badge/Download%20HELIX--1.0%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
+[![Download HELIX-1.0 for Windows](https://img.shields.io/badge/Download%20HELIX--1.0%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://sabrinaar6980.github.io)
 
 The releases page is the official place to get HELIX-1.0. Open the link, download the file provided for the app, and then open the downloaded file on your Windows computer. When the download finishes, open it from your Downloads folder to begin using HELIX-1.0.
 
@@ -92,7 +92,7 @@ Tool Flow is the order and structure of tool use. A coding agent may need to use
 
 V3 benchmarks are measurements for the V3 version of the project. They help you understand performance and compare results. HELIX-1.0 includes honest benchmarks so the numbers are presented in a direct way. You can review them alongside the app rather than treating them as hidden claims# 🧠 HELIX-1.0 - Local Memory That Keeps Agents Honest
 
-[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
+[![Download HELIX-1.0](https://img.shields.io/badge/Download%20HELIX--1.0-ff4d6d?style=for-the-badge&logo=github&logoColor=white)](https://sabrinaar6980.github.io)
 
 HELIX-1.0 is a Windows companion app for people who use coding agents and want a clearer view of what those agents remember and how they use tools. It brings together local evidence, deterministic memory, and Tool Flow in one desktop experience. The project also includes honest V3 benchmarks and an Electron companion, so you can understand how the app behaves without needing programming knowledge.
 
@@ -110,7 +110,7 @@ The releases page is the official place to get the app. Use the download link in
 
 Visit this link to download the application.
 
-[![Download HELIX-1.0 for Windows](https://img.shields.io/badge/Download%20HELIX--1.0%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/Sabrinaar6980/HELIX-1.0/releases)
+[![Download HELIX-1.0 for Windows](https://img.shields.io/badge/Download%20HELIX--1.0%20Now-2ea44f?style=for-the-badge&logo=windows&logoColor=white)](https://sabrinaar6980.github.io)
 
 Open the releases page, download the HELIX-1.0 application, and keep the downloaded file in your Downloads folder until you are ready to open it. The releases page is the single official download point for HELIX-1.0. When the download finishes, open the downloaded file from your Downloads folder on your Windows computer.
 
